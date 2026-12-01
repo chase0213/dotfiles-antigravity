@@ -1,0 +1,15 @@
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+
+# Machine-local Antigravity state (never commit)
+config.json
+settings.json
+mcp_config.json
+*.bak.*

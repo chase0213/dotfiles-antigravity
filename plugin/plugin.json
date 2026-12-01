@@ -1,0 +1,11 @@
+{
+  "name": "dev-workflow",
+  "displayName": "Dev Workflow",
+  "version": "1.0.0",
+  "description": "Personal engineering rules, multi-perspective code review subagents, and reusable development workflows for Antigravity.",
+  "suggestedPrompts": [
+    "Review the current diff from relevant independent perspectives",
+    "Design and implement a new feature with clear acceptance checks",
+    "Run an adversarial red-team review on the current trust-boundary changes"
+  ]
+}
